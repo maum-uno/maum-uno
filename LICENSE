@@ -1,0 +1,16 @@
+# Licensing (`maum-uno`)
+
+Copyright (c) 2026 MauM.
+
+This repository uses a dual-license split matching the nature of each asset:
+
+1. **Documentation, Governance Templates & Technical Standards (`README*`, `ARCHITECTURE*`, `governance/`, `standards/`):**
+   Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
+   Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+   Summary: https://creativecommons.org/licenses/by-nc/4.0/
+
+   You are free to share and adapt this material for **non-commercial purposes** with proper attribution. Commercial ventures aligned with genuine positive impact may request permission directly.
+
+2. **Software Utilities (`tools/`):**
+   Licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+   Full license text: see `tools/LICENSE` (https://www.gnu.org/licenses/gpl-3.0.txt).

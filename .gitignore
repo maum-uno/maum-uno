@@ -1,0 +1,12 @@
+.env
+*.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+previews/
+*.png
+*.jpg
+*.webp
+.DS_Store
+Thumbs.db

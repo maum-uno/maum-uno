@@ -1,0 +1,31 @@
+# ==========================================================
+# Example Root .stignore — Local Workstation <-> Linux VPS
+# ==========================================================
+
+# Operating system metadata
+(?d).DS_Store
+(?d)Thumbs.db
+(?d)$RECYCLE.BIN/
+(?d)System Volume Information/
+
+# Dependencies, VCS & caches (never sync across machines)
+(?d)node_modules/
+(?d).git/
+(?d).venv/
+(?d)__pycache__/
+(?d).pytest_cache/
+
+# Heavy local archives & raw media (preserve bandwidth & VPS disk)
+(?d)*_raw.MP4
+(?d)*_raw.mp4
+(?d)raw-downloads/
+(?d)__backups/
+(?d)Temp/
+
+# Runtime logs & ephemeral session caches
+(?d)*.log
+(?d)*_sessions.json
+
+# Workstation-only / VPS-only folders (example isolation)
+(?d)vps-only/
+(?d)*.tar.gz
