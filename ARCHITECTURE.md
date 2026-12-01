@@ -20,6 +20,16 @@ My background is 14+ years in technical translation and QA under ISO 9001 guidel
 
 ## 2. The Five Pillars
 
+```mermaid
+flowchart LR
+    L0["Layer Zero (Immutable Safety & Honesty)"] --> Root["Root AGENTS.md (SSOT Matrix)"]
+    Root --> Std["standards/ (IF -> THEN Manuals)"]
+    Root --> Tools["tools/ (Stdlib & QA Scripts)"]
+    Work["Local Workstation"] <-->|"Tailscale + Syncthing (.stignore)"| VPS["Linux VPS"]
+    TG["Telegram HITL (Allowlist + os.killpg)"] --> VPS
+    Tools --> Guard["task_guard.py (30% Deletion Guard)"]
+```
+
 ### Pillar 1: Layered Governance & Single Source of Truth (SSOT)
 Rather than stuffing one giant prompt file into every project, rules are split by responsibility so nothing drifts or duplicates:
 

@@ -20,6 +20,16 @@ Mi base viene de más de 14 años en traducción técnica y control de calidad b
 
 ## 2. Los cinco pilares
 
+```mermaid
+flowchart LR
+    L0["Layer Zero (Seguridad y honestidad)"] --> Root["AGENTS.md raíz (Matriz SSOT)"]
+    Root --> Std["standards/ (Manuales IF -> THEN)"]
+    Root --> Tools["tools/ (Scripts stdlib y QA)"]
+    Work["PC local"] <-->|"Tailscale + Syncthing (.stignore)"| VPS["VPS Linux"]
+    TG["Telegram HITL (Lista blanca + os.killpg)"] --> VPS
+    Tools --> Guard["task_guard.py (Guardia del 30%)"]
+```
+
 ### Pilar 1: gobernanza por capas y fuente única de verdad (SSOT)
 En lugar de meter un archivo gigante de instrucciones en cada carpeta, las reglas se separan por nivel de responsabilidad:
 
